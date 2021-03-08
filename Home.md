@@ -43,7 +43,7 @@
 
 	IBC = (Valor Presente Líquido + | Investimento Inicial |) / | Investimento Inicial |
 	IBC = (8562 + 500)/500
-	IBC = 713
+	IBC = 18,124
 
 
 
