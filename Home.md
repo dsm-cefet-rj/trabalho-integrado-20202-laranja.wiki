@@ -1,4 +1,4 @@
-
+1. 
 # Iniciação de Projeto (Business Case)
 
 
@@ -46,9 +46,11 @@
 
 ## 4 – Benefícios
 
-	O benefício seria o suporte que o site daria aos que necessitam de ajuda para organizar suas finanças, algo muito preciso em um país onde não há educação financeira nas escolas.
+	O benefício seria o suporte que o site daria aos que necessitam de ajuda para organizar suas finanças, 
+algo muito preciso em um país onde não há educação financeira nas escolas.
 
 ## 5 – Riscos
 
-	O maior risco é o site não obter o número de cliques necessários para se manter ativo  (o que geraria um prejuízo).
+	O maior risco é o site não obter
+ o número de cliques necessários para se manter ativo  (o que geraria um prejuízo).
 
