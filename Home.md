@@ -55,5 +55,5 @@
 ## 5 – Riscos
 
 
-	O maior risco é o site não obter o número de cliques necessários para se manter ativo (o que geraria um prejuízo).
+	O maior risco é o site não obter o número de cliques necessários para se manter ativo (o que geraria um prejuízo). Além disso, já existem aplicativos como Mobills, Speende que já fazem essa função de organização financeira.
 
