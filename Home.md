@@ -50,7 +50,7 @@
 ## 4 – Benefícios
 
 
-	<br>O benefício seria o suporte que o site daria aos que necessitam de ajuda para organizar suas finanças, algo muito preciso em um país onde não há educação financeira nas escolas.<br/>
+	O benefício seria o suporte que o site daria aos que necessitam de ajuda para organizar suas finanças, algo muito preciso em um país onde não há educação financeira nas escolas.
 
 ## 5 – Riscos
 
