@@ -35,9 +35,11 @@
 
 ## 2 – Período de Retorno
 
+
 	Como o lucro do site se baseia em anúncios, tudo depende do número de cliques, como foi visto na planilha o Período de Retorno seria no mês 21, onde seria pago todo investimento feito no primeiro mês de manutenção do site.
 
 ## 3 – Índice Benefício Custo
+
 
 	IBC = (Valor Presente Líquido + | Investimento Inicial |) / | Investimento Inicial |
 	IBC = (15 + 100)/100
@@ -47,9 +49,11 @@
 
 ## 4 – Benefícios
 
+
 	O benefício seria o suporte que o site daria aos que necessitam de ajuda para organizar suas finanças, algo muito preciso em um país onde não há educação financeira nas escolas.
 
 ## 5 – Riscos
+
 
 	O maior risco é o site não obter o número de cliques necessários para se manter ativo (o que geraria um prejuízo).
 
